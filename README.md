@@ -1,70 +1,95 @@
-# Getting Started with Create React App
+ 👉 https://github.com/Ridafadli/your-shop.git
+ 🛍️ YOUR SHOP
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+YOUR SHOP est une application web de e-commerce développée avec React.js.  
+Elle permet d’afficher des produits classés par catégories, d’ajouter des articles au panier, et de gérer la quantité de chaque produit.  
 
-## Available Scripts
+Le projet est disponible sur GitHub :  
+👉 [https://github.com/Ridafadli/your-shop.git] (https://github.com/Ridafadli/your-shop.git)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+📑 Structure du projet
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+  🏠  Shop → Page d’accueil affichant tous les produits  
+  🧩  Categories → Liste des catégories disponibles  
+  🛒  Cart  → Panier contenant les produits ajoutés avec gestion de la quantité  
+  💬  About  → Page de présentation du magasin  
+  📞  Contact  → Page de contact  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+ 🧰 Technologies utilisées
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Technologie                                              | Rôle                                      |
+|----------------------------------------------------------|-------------------------------------------|
+| ⚛️ React.js                                              | Création de l’interface utilisateur       |
+| 🧭 React Router DOM                                      | Gestion de la navigation entre les pages. |
+| 🎨 CSS                                                   | Mise en forme et design                   |
+| 💡 Phosphor-react                                         | Bibliothèque d’icônes                     |
+| 🧱 Hooks personnalisés (useProducts)                     | Récupération dynamique des données        |
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+ ⚙️ Installation et exécution
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. Cloner le projet
+   ```bash
+   git clone https://github.com/Ridafadli/your-shop.git
+   cd your-shop
+Installer les dépendances
+npm install
+Lancer le projet
+npm start
+Ouvrir dans le navigateur
+http://localhost:3000
+📸 Pages de l’application
+Page	Description
+Shop	Affiche la liste complète des produits
+Categories	Liste toutes les catégories du magasin
+Categorie	Affiche les produits d’une catégorie spécifique
+Cart	Panier dynamique avec boutons + / − pour la quantité
+About	Présente le magasin YOUR SHOP
+Contact	Contient les informations de contact
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+🧱 Arborescence du projet
+src/
+│
+├── components/
+│   ├── Navbar.jsx
+│   ├── ProductCart.jsx
+│
+├── pages/
+│   ├── shop/
+│   │   ├── Shop.jsx
+│   │   └── Product.jsx
+│   ├── cart/
+│   │   ├── Cart.jsx
+│   │   └── ProductCart.jsx
+│   ├── categories/
+│   │   ├── Categories.jsx
+│   │   └── Categorie.jsx
+│   ├── info/
+│   │   ├── About.jsx
+│   │   └── Contact.jsx
+│
+├── useProducts.js
+├── App.jsx
+└── index.js
+💡 Fonctionnalités principales
+✅ Affichage dynamique des produits et catégories
+ ✅ Navigation fluide entre les pages
+ ✅ Panier interactif avec gestion des quantités
+ ✅ Interface simple et réactive
+ ✅ Pages d’informations et de contact intégrées
+🚀 Améliorations possibles
+🧾 Système d’authentification (login / register)
+💳 Intégration d’un système de paiement
+🔍 Fonction de recherche de produits
+🌙 Mode sombre (Dark Mode)
+🧮 Calcul automatique du total du panier
+👨‍💻 Auteur
+Rida Fadli
+ 📧 Rida El Fadli 🌐 GitHub
+© 2025 YOUR SHOP — Tous droits réservés.
